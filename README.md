@@ -1,8 +1,8 @@
-## Hey there! I'm Marina ☀️
+## Hey! I'm Marina ☀️
 
-Hi! My name is Marina Au, and I’m an Interaction Design student at Sheridan College & UI/UX Designer who enjoys dabbling in code and front-end development. I love working on projects that foster travel or learning, and creating small moments of joy for people by producing meaningful & impactful products for the world.
+A UI/UX Designer who's passionate about ... and enjoys dabbling into front-end development. I love working for digital experiences & products that foster travel, learning & connections, and creating small moments of joy for people by producing meaningful & impactful products for the world.
 
-Currently I'm honing my skills in:
+Currently, I'm working on updating my portfolio for full-time work & honing my design-related skills, including:
 
 - 🎨 Visual design
 
